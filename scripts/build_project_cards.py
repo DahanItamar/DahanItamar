@@ -1,3 +1,4 @@
+import base64
 import json
 import os
 import re
@@ -57,17 +58,31 @@ def fetch_counts(repo):
     tree = api_get("/repos/%s/git/trees/HEAD?recursive=1" % repo)
     if not isinstance(tree, dict) or tree.get("truncated") is not False or not isinstance(tree.get("tree"), list):
         raise ApiError("incomplete tree for " + repo)
-    plugins = 0
+    meta = api_get("/repos/%s/contents/.claude-plugin/marketplace.json" % repo)
+    if not isinstance(meta, dict) or meta.get("encoding") != "base64" or not isinstance(meta.get("content"), str):
+        raise ApiError("marketplace.json unavailable for " + repo)
+    try:
+        market = json.loads(base64.b64decode(meta["content"]).decode("utf-8"))
+        entries = market["plugins"]
+        sources = [e["source"] for e in entries]
+    except (ValueError, KeyError, TypeError):
+        raise ApiError("invalid marketplace.json for " + repo)
+    if not all(isinstance(x, str) for x in sources):
+        raise ApiError("invalid marketplace.json for " + repo)
+    folders = set()
+    for src in sources:
+        folder = src.strip().removeprefix("./").strip("/")
+        if folder:
+            folders.add(folder)
+    plugins = len(sources)
     skills = 0
     for item in tree["tree"]:
         path = item.get("path", "")
-        if item.get("type") == "tree" and re.match(r"^plugins/[^/]+$", path):
-            plugins += 1
         if (
-            path.startswith("plugins/")
-            and path.endswith("/SKILL.md")
+            path.endswith("/SKILL.md")
             and "/examples/" not in path
             and "/fixtures/" not in path
+            and any(path.startswith(f + "/") for f in folders)
         ):
             skills += 1
     if plugins == 0 or skills == 0:
