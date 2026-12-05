@@ -1,0 +1,108 @@
+{
+  "illustrations": {
+    "server-shield": "<rect x=\"0\" y=\"3\" width=\"28\" height=\"10\" rx=\"1.5\"/><rect x=\"0\" y=\"19\" width=\"28\" height=\"10\" rx=\"1.5\"/><rect x=\"0\" y=\"35\" width=\"28\" height=\"10\" rx=\"1.5\"/><circle cx=\"6\" cy=\"8\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"6\" cy=\"24\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"6\" cy=\"40\" r=\"1.2\" fill=\"currentColor\"/><path d=\"M32 24H42M39 21L42 24L39 27\"/><path d=\"M54 4L63 8V22C63 30 59 35 54 38C49 35 45 30 45 22V8Z\"/><path d=\"M49.5 21L53 24.5L59 17\"/>",
+    "shelf": "<rect x=\"1\" y=\"14\" width=\"9\" height=\"30\" rx=\"1\"/><rect x=\"13\" y=\"4\" width=\"9\" height=\"40\" rx=\"1\"/><rect x=\"25\" y=\"18\" width=\"9\" height=\"26\" rx=\"1\"/><rect x=\"37\" y=\"8\" width=\"9\" height=\"36\" rx=\"1\"/><rect x=\"49\" y=\"16\" width=\"9\" height=\"28\" rx=\"1\"/><path d=\"M0 45.5H64\"/>",
+    "calendar": "<rect x=\"1\" y=\"3\" width=\"62\" height=\"42\" rx=\"2\"/><path d=\"M1 14H63M22 14V45M43 14V45M1 29.5H63\"/><rect x=\"24\" y=\"16.5\" width=\"17\" height=\"11\" rx=\"1\" fill=\"currentColor\" fill-opacity=\".22\"/>",
+    "funnel": "<path d=\"M3 5H61L38 27V43L26 39V27Z\"/><path d=\"M12 5V1M32 5V0M52 5V1\" /><path d=\"M32 43V47\"/>",
+    "cabinet": "<rect x=\"6\" y=\"2\" width=\"44\" height=\"44\" rx=\"4\"/><rect x=\"12\" y=\"8\" width=\"32\" height=\"16\" rx=\"2\"/><path d=\"M23 8V24M33 8V24\"/><circle cx=\"17\" cy=\"35\" r=\"3\"/><circle cx=\"28\" cy=\"35\" r=\"3\"/><circle cx=\"39\" cy=\"35\" r=\"3\"/><path d=\"M50 12H58V30\"/><circle cx=\"58\" cy=\"9\" r=\"3\" fill=\"currentColor\"/>",
+    "tower": "<path d=\"M20 4H44L40 20H24Z\"/><path d=\"M26 20H38V46H26Z\"/><path d=\"M14 10C11 13 11 17 14 20M8 7C3 12 3 18 8 23\"/><path d=\"M50 10C53 13 53 17 50 20M56 7C61 12 61 18 56 23\"/><path d=\"M0 46H64\"/>"
+  },
+  "cards": [
+    {
+      "repo": "DahanItamar/DockNest",
+      "file": "docknest",
+      "name": "DockNest",
+      "category": "BACKUP & RECOVERY",
+      "hue": "blue",
+      "lines": [
+        "Self-hosted Docker backup and restore",
+        "with a visual server map."
+      ],
+      "illustration": "server-shield",
+      "proof": {
+        "text": "JavaScript · Python · Docker"
+      },
+      "description": "Self-hosted Docker backup and restore with a visual server map."
+    },
+    {
+      "repo": "DahanItamar/SkillShelf",
+      "file": "skillshelf",
+      "name": "SkillShelf",
+      "category": "AGENT SKILLS",
+      "hue": "violet",
+      "lines": [
+        "Agent Skills for Claude Code, Codex,",
+        "Cursor, GitHub Copilot and Gemini CLI."
+      ],
+      "illustration": "shelf",
+      "proof": {
+        "tree_counts": true
+      },
+      "description": "Agent Skills for Claude Code, Codex, Cursor, GitHub Copilot and Gemini CLI."
+    },
+    {
+      "repo": "DahanItamar/Slotline",
+      "file": "slotline",
+      "name": "Slotline",
+      "category": "BOOKING PLATFORM",
+      "hue": "teal",
+      "lines": [
+        "Multi-tenant booking where Postgres prevents",
+        "double booking and isolates every tenant."
+      ],
+      "illustration": "calendar",
+      "proof": {
+        "text": "TypeScript · Fastify · PostgreSQL"
+      },
+      "description": "Multi-tenant booking."
+    },
+    {
+      "repo": "DahanItamar/Winnow",
+      "file": "winnow",
+      "name": "Winnow",
+      "category": "DESKTOP APP",
+      "hue": "amber",
+      "lines": [
+        "Local-first app that turns developer complaints",
+        "into spec-ready ideas, quoting every source."
+      ],
+      "illustration": "funnel",
+      "proof": {
+        "text": "Electron · React · SQLite"
+      },
+      "description": "A local-first desktop app that mines developer complaints into spec-ready project ideas, each quoting its original sources."
+    },
+    {
+      "repo": "DahanItamar/HouseRules",
+      "file": "houserules",
+      "name": "HouseRules",
+      "category": "GAME",
+      "hue": "rose",
+      "lines": [
+        "Offline casino adventure with",
+        "nine cabinets and four rooms."
+      ],
+      "illustration": "cabinet",
+      "proof": {
+        "text": "Godot"
+      },
+      "description": "An offline casino adventure with nine cabinets and four rooms, built with Godot."
+    },
+    {
+      "repo": "DahanItamar/AirportSimulator",
+      "file": "airportsimulator",
+      "name": "AirportSimulator",
+      "category": "SIMULATION",
+      "hue": "green",
+      "lines": [
+        "Real-time airport simulation",
+        "built on ASP.NET Core 8."
+      ],
+      "illustration": "tower",
+      "proof": {
+        "text": "C# · ASP.NET Core 8"
+      },
+      "description": "A real-time airport simulation built with C# and ASP.NET Core 8."
+    }
+  ]
+}
